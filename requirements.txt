@@ -1,0 +1,7 @@
+# Install CPU-only PyTorch first to save ~2.3 GB of bandwidth & disk space:
+# pip install --index-url https://download.pytorch.org/whl/cpu torch
+# Then install the remaining lightweight dependencies:
+# pip install numpy tokenizers
+torch>=2.2.0
+numpy>=1.26.0
+tokenizers>=0.19.0,<1.0.0
